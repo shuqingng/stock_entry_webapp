@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stock Entry Timing Assistant</title>
+    <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Stock Entry Timing Assistant</h1>
+      <p class="subtitle">For long-term entry timing support only; not financial advice.</p>
+      <section class="controls">
+        <input id="tickerInput" type="text" value="META" maxlength="10" />
+        <button id="analyzeBtn">Analyze</button>
+      </section>
+
+      <section id="status"></section>
+      <section id="decisionCards" class="cards"></section>
+      <section id="chart" class="chart"></section>
+      <section id="details" class="cards"></section>
+    </main>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
